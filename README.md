@@ -17,7 +17,7 @@ For an offline player, the mod loads the saved player data, displays the stored 
 
 ## Build
 
-Minecraft 26.4 requires Java 25. From this folder run:
+Minecraft 26.4 requires Java 25. The CI workflow uses Gradle 9.9.4. From this folder run:
 
 ```bash
 gradle build
