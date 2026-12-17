@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "invsee",
+  "version": "${version}",
+  "name": "InvSee",
+  "description": "OP-only inventory and Ender Chest inspection, including offline player data.",
+  "authors": ["Grim"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["dev.grim.invsee.InvSeeMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
